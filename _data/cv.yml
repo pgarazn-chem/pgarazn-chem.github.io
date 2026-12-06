@@ -4,7 +4,7 @@ cv:
   email: "pablo.garcia_aznar@ens-lyon.fr"
   location: "CNRS, ENS de Lyon, UMR 5182, Laboratoire de Chimie, F69342, Lyon, France"
   image: "assets/img/prof_pic.jpg"
-  summary: "Postdoctoral researcher in Computational Chemistry at ENS de Lyon (Laboratoire de Chimie, UMR 5182), specializing in DFT, machine-learning interatomic potentials, and mechanistic modeling of heterogeneous and 2D catalysts."
+  summary: "Postdoctoral researcher in Computational Chemistry at ENS de Lyon (Laboratoire de Chimie, UMR 5182), specializing in DFT, machine-learning interatomic potentials, and mechanistic modeling of reactions on heterogeneous catalysts."
 
   social_networks:
     - network: GitHub
@@ -172,12 +172,12 @@ cv:
         issuer: "Universitat Politècnica de València"
         icon: "fa-solid fa-chart-line"
 
-    Selected Presentations:
-      - bullet: "**Oral** — *Mechanistic Insights in Acceptorless Dehydrogenation of N-Heterocycles Using Graphenes as Carbocatalysts*, 8th Winter Meeting 2026, Valencia, Spain (Feb 2026)."
-      - bullet: "**Oral** — *MXenes as heterogeneous catalysts: Computational insight into the regioselective anti-Markovnikov hydroamination of terminal alkynes*, XV Conference of Young Researchers in Atomic and Molecular Physics (ICMol, Burjassot, Feb 2024) & ITQ–Catalysis Hub Meeting at Diamond Light Source (Abingdon, UK, Sep 2023)."
-      - bullet: "**Poster** — *Computational insight into the guanylation of carbodiimides via Ti₃C₂Tₓ MXene as a heterogeneous catalyst*, CCP5 Summer School 2025 (Newcastle, UK, Jul 2025), 7th Winter Meeting 2025 (Valencia, Feb 2025), and EUROMXENE Congress 2024 (Valencia, Jun 2024)."
-      - bullet: '**Poster** — *Enhancement of intramolecular charge transfer in carbon nitride by attaching 2,4,5-trichlorophenoxyacetic acid as electron acceptor units*, Workshop "Tailoring Reaction Pathways by Catalysis", Liblice, Czechia (Sep 2023).'
-      - bullet: "**Poster** — *Computational investigations on the reactivity of inverse electron-demand Diels–Alder reactions of fused-norbornenes with 3,6-dipyridin-2-yl-1,2,4,5-tetrazine*, 2nd Workshop for Young Researchers in Chemistry, Burjassot, Spain (May 2022)."
+   # Selected Presentations:
+   #   - bullet: "**Oral** — *Mechanistic Insights in Acceptorless Dehydrogenation of N-Heterocycles Using Graphenes as Carbocatalysts*, 8th Winter Meeting 2026, Valencia, Spain (Feb 2026)."
+   #   - bullet: "**Oral** — *MXenes as heterogeneous catalysts: Computational insight into the regioselective anti-Markovnikov hydroamination of terminal alkynes*, XV Conference of Young Researchers in Atomic and Molecular Physics (ICMol, Burjassot, Feb 2024) & ITQ–Catalysis Hub Meeting at Diamond Light Source (Abingdon, UK, Sep 2023)."
+   #   - bullet: "**Poster** — *Computational insight into the guanylation of carbodiimides via Ti₃C₂Tₓ MXene as a heterogeneous catalyst*, CCP5 Summer School 2025 (Newcastle, UK, Jul 2025), 7th Winter Meeting 2025 (Valencia, Feb 2025), and EUROMXENE Congress 2024 (Valencia, Jun 2024)."
+   #   - bullet: '**Poster** — *Enhancement of intramolecular charge transfer in carbon nitride by attaching 2,4,5-trichlorophenoxyacetic acid as electron acceptor units*, Workshop "Tailoring Reaction Pathways by Catalysis", Liblice, Czechia (Sep 2023).'
+   #   - bullet: "**Poster** — *Computational investigations on the reactivity of inverse electron-demand Diels–Alder reactions of fused-norbornenes with 3,6-dipyridin-2-yl-1,2,4,5-tetrazine*, 2nd Workshop for Young Researchers in Chemistry, Burjassot, Spain (May 2022)."
 
     Service & Peer Review:
       - bullet: "**Peer Reviewer** — *RSC Advances* (3 reviewed manuscripts)."
@@ -197,6 +197,11 @@ cv:
       #   icon: "fa-solid fa-envelope"
       #   email: "gsastre@itq.upv.es"
       #   reference: "PhD Thesis Advisor. Instituto de Tecnología Química (UPV-CSIC)."
+      
+       - name: "Prof. Hermenegildo García"
+         icon: "fa-solid fa-envelope"
+         email: "gsastre@itq.upv.es"
+         reference: "PhD Thesis Advisor. Instituto de Tecnología Química (UPV-CSIC)."
 
       - name: "Dr. Jorge Escorihuela"
         icon: "fa-solid fa-envelope"
