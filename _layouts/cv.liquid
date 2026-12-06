@@ -97,6 +97,7 @@ layout: default
                     {% if cv.address.city %}{{ cv.address.city }}, {% endif %}
                     {% if cv.address.region %}{{ cv.address.region }} {% endif %}
                     {% if cv.address.postalCode %}{{ cv.address.postalCode }}{% endif %}
+                    {% if cv.address.country %}, {{ cv.address.country }}{% elsif cv.address.countryCode %}, {{ cv.address.countryCode }}{% endif %}
                   </td>
                 </tr>
               {% endif %}
