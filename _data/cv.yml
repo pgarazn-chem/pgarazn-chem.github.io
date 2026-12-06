@@ -194,6 +194,11 @@ cv:
     #     end_date: 2023-12-31
 
     References:
+      # - name: "Dr. Germán Sastre"
+      #   icon: "fa-solid fa-envelope"
+      #   email: "gsastre@itq.upv.es"
+      #   reference: "PhD Thesis Advisor. Instituto de Tecnología Química (UPV-CSIC)."
+
       - name: "Prof. Hermenegildo García"
         icon: "fa-solid fa-envelope"
         email: "hgarcia@itq.upv.es"
