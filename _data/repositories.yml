@@ -5,9 +5,7 @@ repo_description_lines_max: 4
 
 github_repos:
   - pgarazn-chem/pgarazn-chem.github.io
-  # Añade debajo el resto de tus repositorios públicos siguiendo el mismo formato:
   - pgarazn-chem/MCP_docs_ASE_CASTEP
   - pgarazn-chem/MCP_docs_CP2K_MACE
-  - pgarazn-chem/HPCLoom 
+  - pgarazn-chem/HPCLoom
   - pgarazn-chem/SAM-analyzer
-  # - pgarazn-chem/HPC-AI

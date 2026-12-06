@@ -2,19 +2,19 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD in Computational Chemistry | Incoming Postdoctoral Researcher at ENS de Lyon
+subtitle: PhD in Computational Chemistry | Postdoctoral Researcher at <a href="https://www.ens-lyon.fr/CHIMIE/recherche/Teams/Chimie_Theorique">ENS de Lyon</a>
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Química Teórica </p>
-    <p>HG-Energy </p>
-    <p>Avenida de los Naranjos, s/n </p>
-    <p>Valencia, Valencia, Spain, 46022 </p>
+    <p>Laboratoire de Chimie (UMR 5182)</p>
+    <p>ENS de Lyon, CNRS</p>
+    <p>46, allée d’Italie</p>
+    <p>69364 Lyon Cedex 07, France</p>
 
-selected_papers: fa # includes a list of papers marked as "selected={true}"
+selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -27,12 +27,7 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-I recently completed my PhD in Theoretical and Computational Sustainable Chemistry (September 2026) at the [Instituto de Tecnología Química](https://itq.upv-csic.es/en) under the supervision of Germán Sastre within the [Hermenegildo García group](https://hg-energy.eu/). Starting in Winter 2026/2027, I will join the [École Normale Supérieure de Lyon (ENS de Lyon)](https://www.ens-lyon.fr/CHIMIE/recherche/Teams/Chimie_Theorique) as a Postdoctoral Researcher, within the [IsoPROPEL project](https://isopropel.eu/). My research has focused on the theoretical simulation of MXenes and graphenes as catalysts, specifically aiming to elucidate reaction mechanisms and predict material properties via DFT and machine-learning techniques.
 
-[//]: # Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Postdoctoral Researcher in Computational Chemistry at the [École Normale Supérieure de Lyon (ENS de Lyon)](https://www.ens-lyon.fr/CHIMIE/recherche/Teams/Chimie_Theorique) (Laboratoire de Chimie, UMR 5182, Axe Chimie Théorique et Thermodynamique Moléculaire), working on computational catalysis within the [IsoPROPEL project](https://isopropel.eu/).
 
-
-[//]: # Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-
-[//]: # Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Previously, I completed my PhD in Theoretical and Computational Sustainable Chemistry (September 2026) at the [Instituto de Tecnología Química (UPV-CSIC)](https://itq.upv-csic.es/en) under the supervision of Germán Sastre within the [Hermenegildo García group](https://hg-energy.eu/). My research focuses on the theoretical simulation of heterogeneous and 2D catalysts (including MXenes and graphenes), aiming to elucidate reaction mechanisms and predict material properties via DFT and machine-learning interatomic potentials.

@@ -1,9 +1,31 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"JACS":
+  url: https://pubs.acs.org/journal/jacsat
+  color: "#003366"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"ACS AMI":
+  url: https://pubs.acs.org/journal/aamick
+  color: "#1a5276"
 
-"Vision":
-  color: "#009f36"
+"Angew. Chem.":
+  url: https://onlinelibrary.wiley.com/journal/15213773
+  color: "#8e1b1b"
+
+"J. Catal.":
+  url: https://www.sciencedirect.com/journal/journal-of-catalysis
+  color: "#c05621"
+
+"Chem. Eng. J.":
+  url: https://www.sciencedirect.com/journal/chemical-engineering-journal
+  color: "#b45309"
+
+"EES Catal.":
+  url: https://pubs.rsc.org/en/journals/journalissues/ey
+  color: "#0f766e"
+
+"OBC":
+  url: https://pubs.rsc.org/en/journals/journalissues/ob
+  color: "#1e6091"
+
+"Chem. Ing. Tech.":
+  url: https://onlinelibrary.wiley.com/journal/15222640
+  color: "#4a5568"
