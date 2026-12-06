@@ -1,10 +1,10 @@
 cv:
   name: "Pablo García Aznar"
-  label: "PhD in Computational Sustainable Chemistry"
-  email: "pgarazn@itq.upv.es"
-  location: "ITQ, UPV-CSIC, Valencia, Spain"
+  label: "Postdoc in Computational Chemistry"
+  email: "pablo.garcia_aznar@ens-lyon.fr"
+  location: "ENS de Lyon, Laboratoire de Chimie, F69342, Lyon, France"
   image: "assets/img/prof_pic.jpg"
-  summary: "PhD in Sustainable Chemistry specializing in the computational study and design of graphene-based and MXene-based catalysts for chemical, energy, and environmental applications."
+  summary: "Postdoc in Computational Chemistry at ENS Lyon."
 
   social_networks:
     - network: GitHub
@@ -13,18 +13,18 @@ cv:
       username: "0000-0003-0586-0037"
 
   address:
-    street: "Av. dels Tarongers s/n"
-    city: "València"
-    region: "Valencia"
-    postalCode: "46022"
-    countryCode: "ES"
+    street: "46, allée d’Italie"
+    city: "Lyon"
+    region: "Auvergne-Rhône-Alpes"
+    postalCode: "69364"
+    countryCode: "FR"
 
   sections:
     Education:
       - institution: "Universitat Politècnica de València"
         location: "València, Spain"
         url: "https://www.upv.es/"
-        area: "Sustainable Chemistry"
+        area: "Sustainable (Computational) Chemistry"
         studyType: "PhD"
         start_date: "2022-12"
         end_date: "2026-09"
@@ -55,6 +55,14 @@ cv:
           - "Bachelor's thesis: Synthesis of chiral homopropargylic amides for intermolecular Pauson-Khand reactions."
 
     Experience:
+    - company: "CNRS, ENS de Lyon, UMR 5182, Laboratoire de Chimie, F69342, Lyon, France"
+        position: "Postdoc, Axe Chimie Théorique et Thermodynamique Moléculaire"
+        location: "46, allée d’Italie 69364 Lyon CEDEX 07, France"
+        start_date: "2026-12"
+        end_date: "-"
+        summary: "Postdoc in Computational Chemistry with a focus in catalysis"
+        highlights:
+
       - company: "Instituto de Tecnología Química (UPV-CSIC), Universitat Politècnica de València"
         position: "PhD Research contract, Theoretical Chemistry Department"
         location: "València, Valencia,<br> Spain"
@@ -167,10 +175,10 @@ cv:
     #     end_date: 2023-12-31
 
     References:
-      - name: "Dr. Germán Sastre"
-        icon: "fa-solid fa-envelope"
-        email: "gsastre@itq.upv.es"
-        reference: "PhD Thesis Advisor. Instituto de Tecnología Química (UPV-CSIC)."
+     # - name: "Dr. Germán Sastre"
+     #   icon: "fa-solid fa-envelope"
+     #   email: "gsastre@itq.upv.es"
+     #   reference: "PhD Thesis Advisor. Instituto de Tecnología Química (UPV-CSIC)."
 
       - name: "Dr. Jorge Escorihuela"
         icon: "fa-solid fa-envelope"
